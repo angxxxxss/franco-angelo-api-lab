@@ -1,0 +1,2 @@
+/* Stile globale essenziale; il layout dei componenti usa Bootstrap. */
+body { min-width: 320px; background: #f8f9fa; }

@@ -1,0 +1,6 @@
+/node_modules
+/dist
+/.angular
+# Le chiavi personali NASA restano solo in locale
+/src/environments/environment.ts
+/src/environments/environment.development.ts
